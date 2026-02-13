@@ -1,0 +1,13 @@
+# Ignore Excel databases
+users.xlsx
+
+# Ignore downloaded media
+downloads/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.venv/
